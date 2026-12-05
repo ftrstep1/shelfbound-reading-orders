@@ -1,0 +1,3887 @@
+[
+  {
+    "name": "Hercule Poirot",
+    "author": "Agatha Christie",
+    "note": "Publication order of the Poirot novels",
+    "books": [
+      {
+        "title": "The Mysterious Affair at Styles",
+        "number": "1"
+      },
+      {
+        "title": "The Murder on the Links",
+        "number": "2"
+      },
+      {
+        "title": "The Murder of Roger Ackroyd",
+        "number": "3"
+      },
+      {
+        "title": "The Big Four",
+        "number": "4"
+      },
+      {
+        "title": "The Mystery of the Blue Train",
+        "number": "5"
+      },
+      {
+        "title": "Peril at End House",
+        "number": "6"
+      },
+      {
+        "title": "Lord Edgware Dies",
+        "number": "7"
+      },
+      {
+        "title": "Murder on the Orient Express",
+        "number": "8"
+      },
+      {
+        "title": "Three Act Tragedy",
+        "number": "9"
+      },
+      {
+        "title": "Death in the Clouds",
+        "number": "10"
+      },
+      {
+        "title": "The ABC Murders",
+        "number": "11"
+      },
+      {
+        "title": "Murder in Mesopotamia",
+        "number": "12"
+      },
+      {
+        "title": "Cards on the Table",
+        "number": "13"
+      },
+      {
+        "title": "Dumb Witness",
+        "number": "14"
+      },
+      {
+        "title": "Death on the Nile",
+        "number": "15"
+      },
+      {
+        "title": "Appointment with Death",
+        "number": "16"
+      },
+      {
+        "title": "Hercule Poirot's Christmas",
+        "number": "17"
+      },
+      {
+        "title": "Sad Cypress",
+        "number": "18"
+      },
+      {
+        "title": "One, Two, Buckle My Shoe",
+        "number": "19"
+      },
+      {
+        "title": "Evil Under the Sun",
+        "number": "20"
+      },
+      {
+        "title": "Five Little Pigs",
+        "number": "21"
+      },
+      {
+        "title": "The Hollow",
+        "number": "22"
+      },
+      {
+        "title": "Taken at the Flood",
+        "number": "23"
+      },
+      {
+        "title": "Mrs McGinty's Dead",
+        "number": "24",
+        "aliases": [
+          "Mrs. McGinty's Dead"
+        ]
+      },
+      {
+        "title": "After the Funeral",
+        "number": "25"
+      },
+      {
+        "title": "Hickory Dickory Dock",
+        "number": "26"
+      },
+      {
+        "title": "Dead Man's Folly",
+        "number": "27"
+      },
+      {
+        "title": "Cat Among the Pigeons",
+        "number": "28"
+      },
+      {
+        "title": "The Adventure of the Christmas Pudding",
+        "number": "28.5"
+      },
+      {
+        "title": "Third Girl",
+        "number": "29"
+      },
+      {
+        "title": "Hallowe'en Party",
+        "number": "30"
+      },
+      {
+        "title": "Elephants Can Remember",
+        "number": "31",
+        "aliases": [
+          "Book 40 - Elephants Can Remember"
+        ]
+      },
+      {
+        "title": "Curtain",
+        "number": "32",
+        "aliases": [
+          "Curtain - Poirot's Last Case",
+          "Curtain: Poirot's Last Case",
+          "Book 41 - Curtain - Poirot's Last Case"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Miss Marple",
+    "author": "Agatha Christie",
+    "books": [
+      {
+        "title": "Murder at the Vicarage",
+        "number": "1",
+        "aliases": [
+          "Miss Marple 01: Murder at the Vicarage"
+        ]
+      },
+      {
+        "title": "The Body in the Library",
+        "number": "2",
+        "aliases": [
+          "Miss Marple 02: The Body in the Library"
+        ]
+      },
+      {
+        "title": "The Moving Finger",
+        "number": "3",
+        "aliases": [
+          "Miss Marple 03: The Moving Finger"
+        ]
+      },
+      {
+        "title": "Sleeping Murder",
+        "number": "4",
+        "aliases": [
+          "Miss Marple 04: Sleeping Murder"
+        ]
+      },
+      {
+        "title": "A Murder Is Announced",
+        "number": "5",
+        "aliases": [
+          "Miss Marple 05: A Murder Is Announced"
+        ]
+      },
+      {
+        "title": "They Do It With Mirrors",
+        "number": "6",
+        "aliases": [
+          "Miss Marple 06: They Do It With Mirrors"
+        ]
+      },
+      {
+        "title": "A Pocket Full of Rye",
+        "number": "7",
+        "aliases": [
+          "Miss Marple 07: A Pocket Full of Rye"
+        ]
+      },
+      {
+        "title": "4.50 From Paddington",
+        "number": "8",
+        "aliases": [
+          "Miss Marple 08: 4.50 From Paddington"
+        ]
+      },
+      {
+        "title": "The Mirror Crack'd From Side to Side",
+        "number": "9",
+        "aliases": [
+          "Miss Marple 09: The Mirror Crack'd From Side to Side"
+        ]
+      },
+      {
+        "title": "A Caribbean Mystery",
+        "number": "10",
+        "aliases": [
+          "Miss Marple 10: A Caribbean Mystery"
+        ]
+      },
+      {
+        "title": "At Bertram's Hotel",
+        "number": "11",
+        "aliases": [
+          "Miss Marple 11: At Bertram's Hotel"
+        ]
+      },
+      {
+        "title": "Nemesis",
+        "number": "12",
+        "aliases": [
+          "Miss Marple 12: Nemesis"
+        ]
+      },
+      {
+        "title": "Miss Marple's Final Cases",
+        "number": "13",
+        "aliases": [
+          "Miss Marple 13: Miss Marple's Final Cases"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Alien",
+    "author": "Alan Dean Foster",
+    "books": [
+      {
+        "title": "Covenant Origins",
+        "number": "1",
+        "aliases": [
+          "Alien: Covenant Origins",
+          "Book 01 - Covenant Origins"
+        ]
+      },
+      {
+        "title": "Alien Covenant",
+        "number": "2",
+        "aliases": [
+          "Alien: Covenant",
+          "Book 02 - Alien Covenant"
+        ]
+      },
+      {
+        "title": "Alien",
+        "number": "3",
+        "aliases": [
+          "Book 03 - Alien"
+        ]
+      },
+      {
+        "title": "Alien Out of the Shadows",
+        "number": "4",
+        "aliases": [
+          "Book 04 - Alien Out of the Shadows"
+        ]
+      },
+      {
+        "title": "Alien River of Pain",
+        "number": "5",
+        "aliases": [
+          "Book 05 - Alien River of Pain"
+        ]
+      },
+      {
+        "title": "Alien Sea of Sorrows",
+        "number": "6",
+        "aliases": [
+          "Book 06 - Alien Sea of Sorrows"
+        ]
+      },
+      {
+        "title": "Aliens",
+        "number": "7",
+        "aliases": [
+          "Book 07 - Aliens"
+        ]
+      },
+      {
+        "title": "Alien 3",
+        "number": "8",
+        "aliases": [
+          "Book 08 - Alien 3"
+        ]
+      },
+      {
+        "title": "Alien Resurrection",
+        "number": "9",
+        "aliases": [
+          "Book 09 - Alien Resurrection"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Poseidon's Children",
+    "author": "Alastair Reynolds",
+    "books": [
+      {
+        "title": "Blue Remembered Earth",
+        "number": "1"
+      },
+      {
+        "title": "On the Steel Breeze",
+        "number": "2"
+      },
+      {
+        "title": "Poseidon's Wake",
+        "number": "3"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Revelation Space",
+    "author": "Alastair Reynolds",
+    "books": [
+      {
+        "title": "Revelation Space",
+        "number": "1"
+      },
+      {
+        "title": "Chasm City",
+        "number": "2"
+      },
+      {
+        "title": "Redemption Ark",
+        "number": "3"
+      },
+      {
+        "title": "Absolution Gap",
+        "number": "4"
+      },
+      {
+        "title": "The Prefect",
+        "number": "5"
+      },
+      {
+        "title": "Diamond Dogs, Turquoise Days",
+        "number": "6"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "The Prefect Dreyfus Emergencies",
+    "author": "Alastair Reynolds",
+    "books": [
+      {
+        "title": "Elysium Fire",
+        "number": "2"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "The Revenger Series",
+    "author": "Alastair Reynolds",
+    "books": [
+      {
+        "title": "Revenger",
+        "number": "1"
+      },
+      {
+        "title": "Shadow Captain",
+        "number": "2"
+      },
+      {
+        "title": "Bone Silence",
+        "number": "3"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Color Purple",
+    "author": "Alice Walker",
+    "books": [
+      {
+        "title": "The Color Purple",
+        "number": "1"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Alien vs. Predator",
+    "author": "",
+    "books": [
+      {
+        "title": "The Predator - Hunters and Hunted",
+        "number": "1",
+        "aliases": [
+          "The Predator: Hunters and Hunted"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Witcher",
+    "author": "Andrzej Sapkowski",
+    "books": [
+      {
+        "title": "The Last Wish",
+        "number": "1",
+        "aliases": [
+          "The Last Wish (Unabridged)"
+        ]
+      },
+      {
+        "title": "Sword of Destiny",
+        "number": "2",
+        "aliases": [
+          "Sword of Destiny (Unabridged)"
+        ]
+      },
+      {
+        "title": "Blood of Elves",
+        "number": "3",
+        "aliases": [
+          "Blood of Elves (Unabridged)"
+        ]
+      },
+      {
+        "title": "Time of Contempt",
+        "number": "4",
+        "aliases": [
+          "Time of Contempt (Unabridged)"
+        ]
+      },
+      {
+        "title": "Baptism of Fire",
+        "number": "5",
+        "aliases": [
+          "Baptism of Fire (Unabridged)"
+        ]
+      },
+      {
+        "title": "The Tower of the Swallow",
+        "number": "6",
+        "aliases": [
+          "The Tower of the Swallow (Unabridged)"
+        ]
+      },
+      {
+        "title": "Lady of the Lake",
+        "number": "7",
+        "aliases": [
+          "Lady of the Lake (Unabridged)"
+        ]
+      },
+      {
+        "title": "Season of Storms",
+        "number": "8",
+        "aliases": [
+          "Season of Storms (Unabridged)"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Lives of the Mayfair Witches",
+    "author": "Anne Rice",
+    "books": [
+      {
+        "title": "The Witching Hour",
+        "number": "1",
+        "aliases": [
+          "Lives of the Mayfair Witches - Book 01 - The Witching Hour"
+        ]
+      },
+      {
+        "title": "Lasher",
+        "number": "2",
+        "aliases": [
+          "Lives of the Mayfair Witches - Book 02 - Lasher"
+        ]
+      },
+      {
+        "title": "Taltos",
+        "number": "3",
+        "aliases": [
+          "Lives of the Mayfair Witches - Book 03 - Taltos"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Vampire Chronicles",
+    "author": "Anne Rice",
+    "books": [
+      {
+        "title": "Interview with the Vampire",
+        "number": "1"
+      },
+      {
+        "title": "The Vampire Lestat",
+        "number": "2"
+      },
+      {
+        "title": "The Queen of the Damned",
+        "number": "3",
+        "aliases": [
+          "Book 03 - The Queen of the Damned",
+          "Queen of the Damned"
+        ]
+      },
+      {
+        "title": "The Tale of the Body Thief",
+        "number": "4",
+        "aliases": [
+          "Book 04 - The Tale of the Body Thief"
+        ]
+      },
+      {
+        "title": "Memnoch the Devil",
+        "number": "5",
+        "aliases": [
+          "Book 05 - Memnoch the Devil"
+        ]
+      },
+      {
+        "title": "The Vampire Armand",
+        "number": "6",
+        "aliases": [
+          "Book 06 - The Vampire Armand"
+        ]
+      },
+      {
+        "title": "Merrick",
+        "number": "7",
+        "aliases": [
+          "Book 07 - Merrick"
+        ]
+      },
+      {
+        "title": "Blood and Gold",
+        "number": "8",
+        "aliases": [
+          "Book 08 - Blood and Gold"
+        ]
+      },
+      {
+        "title": "Blackwood Farm",
+        "number": "9",
+        "aliases": [
+          "Book 09 - Blackwood Farm"
+        ]
+      },
+      {
+        "title": "Blood Canticle",
+        "number": "10",
+        "aliases": [
+          "Book 10 - Blood Canticle"
+        ]
+      },
+      {
+        "title": "Prince Lestat",
+        "number": "11",
+        "aliases": [
+          "Book 11 - Prince Lestat"
+        ]
+      },
+      {
+        "title": "Prince Lestat and the Realms of Atlantis",
+        "number": "12",
+        "aliases": [
+          "Book 12 - Prince Lestat and the Realms of Atlantis"
+        ]
+      },
+      {
+        "title": "Blood Communion",
+        "number": "13",
+        "aliases": [
+          "Book 13 - Blood Communion"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Rama",
+    "author": "Arthur C. Clarke",
+    "books": [
+      {
+        "title": "Rendezvous With Rama",
+        "number": "1",
+        "aliases": [
+          "Rama - Book 01 - Rendezvous With Rama",
+          "Rendezvous with Rama"
+        ]
+      },
+      {
+        "title": "Rama II",
+        "number": "2",
+        "aliases": [
+          "Rama - Book 02 - Rama II"
+        ]
+      },
+      {
+        "title": "The Garden of Rama",
+        "number": "3",
+        "aliases": [
+          "Rama - Book 03 - The Garden of Rama"
+        ]
+      },
+      {
+        "title": "Rama Revealed",
+        "number": "4",
+        "aliases": [
+          "Rama - Book 04 - Rama Revealed"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Space Odyssey",
+    "author": "Arthur C. Clarke",
+    "books": [
+      {
+        "title": "2001 A Space Odyssey",
+        "number": "1"
+      },
+      {
+        "title": "2010 - Odyssey Two",
+        "number": "2",
+        "aliases": [
+          "2010: Odyssey Two",
+          "Space Odyssey - Book 02 - 2010: Odyssey Two"
+        ]
+      },
+      {
+        "title": "2061 - Odyssey Three",
+        "number": "3",
+        "aliases": [
+          "2061: Odyssey Three",
+          "Space Odyssey - Book 03 - 2061: Odyssey Three"
+        ]
+      },
+      {
+        "title": "3001 - The Final Odyssey",
+        "number": "4",
+        "aliases": [
+          "3001: The Final Odyssey",
+          "Space Odyssey - Book 04 - 3001: The Final Odyssey"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Strain Trilogy",
+    "author": "Chuck Hogan",
+    "books": [
+      {
+        "title": "The Strain",
+        "number": "1",
+        "aliases": [
+          "The Strain Trilogy - Book 01 - The Strain"
+        ]
+      },
+      {
+        "title": "The Fall",
+        "number": "2",
+        "aliases": [
+          "The Strain Trilogy - Book 02 - The Fall"
+        ]
+      },
+      {
+        "title": "The Night Eternal",
+        "number": "3",
+        "aliases": [
+          "The Strain Trilogy - Book 03 - The Night Eternal"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Cosmere",
+    "author": "",
+    "books": [
+      {
+        "title": "White Sand",
+        "number": "1",
+        "aliases": [
+          "Cosmere - Book 01 - White Sand"
+        ]
+      },
+      {
+        "title": "Elantris",
+        "number": "2",
+        "aliases": [
+          "Cosmere - Book 01 - Elantris"
+        ]
+      },
+      {
+        "title": "Warbreaker",
+        "number": "3",
+        "aliases": [
+          "Cosmere: Warbreaker (GraphicAudio)"
+        ]
+      },
+      {
+        "title": "The Final Empire",
+        "number": "4",
+        "aliases": [
+          "The Mistborn Saga - 01 - The Final Empire"
+        ]
+      },
+      {
+        "title": "The Well of Ascension",
+        "number": "5",
+        "aliases": [
+          "Cosmere - Book 03 - The Well of Ascension"
+        ]
+      },
+      {
+        "title": "The Hero of Ages",
+        "number": "6",
+        "aliases": [
+          "Cosmere - Book 04 - The Hero of Ages"
+        ]
+      },
+      {
+        "title": "Secret History",
+        "number": "7",
+        "aliases": [
+          "Cosmere - Book 05 - Secret History"
+        ]
+      },
+      {
+        "title": "The Way of Kings",
+        "number": "8",
+        "aliases": [
+          "Cosmere - Book 06 - The Way of Kings"
+        ]
+      },
+      {
+        "title": "Words of Radiance",
+        "number": "9",
+        "aliases": [
+          "Cosmere - Book 07 - Words of Radiance"
+        ]
+      },
+      {
+        "title": "Edgedancer",
+        "number": "10",
+        "aliases": [
+          "Cosmere - Book 08 - Edgedancer"
+        ]
+      },
+      {
+        "title": "Oathbringer",
+        "number": "11",
+        "aliases": [
+          "Cosmere - Book 09 - Oathbringer"
+        ]
+      },
+      {
+        "title": "Dawnshard",
+        "number": "12",
+        "aliases": [
+          "Cosmere - Book 10 - Dawnshard"
+        ]
+      },
+      {
+        "title": "Rhythm of War",
+        "number": "13",
+        "aliases": [
+          "Cosmere - Book 11 - Rhythm of War"
+        ]
+      },
+      {
+        "title": "The Alloy of Law",
+        "number": "14",
+        "aliases": [
+          "Cosmere - Book 12 - The Alloy of Law"
+        ]
+      },
+      {
+        "title": "Shadows of Self",
+        "number": "15",
+        "aliases": [
+          "Cosmere - Book 13 - Shadows of Self"
+        ]
+      },
+      {
+        "title": "The Bands of Mourning",
+        "number": "16",
+        "aliases": [
+          "Cosmere - Book 14 - The Bands of Mourning"
+        ]
+      },
+      {
+        "title": "The Lost Metal",
+        "number": "17",
+        "aliases": [
+          "Cosmere - Book 15 - The Lost Metal"
+        ]
+      },
+      {
+        "title": "Tress of the Emerald Sea",
+        "number": "18",
+        "aliases": [
+          "Cosmere: Tress of the Emerald Sea (Graphic Audio)"
+        ]
+      },
+      {
+        "title": "Yumi and the Nightmare Painter",
+        "number": "19",
+        "aliases": [
+          "Cosmere: Yumi and the Nightmare Painter (Graphic Audio)"
+        ]
+      },
+      {
+        "title": "The Sunlit Man",
+        "number": "20",
+        "aliases": [
+          "Cosmere: The Sunlit Man"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Robert Langdon",
+    "author": "Dan Brown",
+    "books": [
+      {
+        "title": "Angels & Demons",
+        "number": "1"
+      },
+      {
+        "title": "The Da Vinci Code",
+        "number": "2"
+      },
+      {
+        "title": "The Lost Symbol",
+        "number": "3"
+      },
+      {
+        "title": "Inferno",
+        "number": "4"
+      },
+      {
+        "title": "Origin",
+        "number": "5"
+      },
+      {
+        "title": "The Secret of Secrets",
+        "number": "6",
+        "aliases": [
+          "Robert Langdon - Book 06 - The Secret of Secrets"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Divine Comedy",
+    "author": "Dante Alighieri",
+    "books": [
+      {
+        "title": "The Divine Comedy",
+        "number": "1-3"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Dark Adventure Radio Theatre",
+    "author": "Dark Adventure Radio Theatre",
+    "books": [
+      {
+        "title": "At the Mountains of Madness",
+        "number": "1",
+        "aliases": [
+          "Season I - The Core Mythos - Book 01 - At the Mountains of Madness"
+        ]
+      },
+      {
+        "title": "The Dunwich Horror",
+        "number": "2",
+        "aliases": [
+          "Season I - The Core Mythos - Book 02 - The Dunwich Horror"
+        ]
+      },
+      {
+        "title": "The Colour Out of Space",
+        "number": "3",
+        "aliases": [
+          "Season I - The Core Mythos - Book 03 - The Colour Out of Space"
+        ]
+      },
+      {
+        "title": "The Shunned House",
+        "number": "4",
+        "aliases": [
+          "Book 04 - The Shunned House"
+        ]
+      },
+      {
+        "title": "The Rats in the Walls",
+        "number": "5",
+        "aliases": [
+          "Book 05 - The Rats in the Walls"
+        ]
+      },
+      {
+        "title": "The Case of Charles Dexter Ward",
+        "number": "6",
+        "aliases": [
+          "Book 06 - The Case of Charles Dexter Ward"
+        ]
+      },
+      {
+        "title": "Herbert West - Reanimator",
+        "number": "7",
+        "aliases": [
+          "Book 07 - Herbert West - Reanimator",
+          "Reanimator"
+        ]
+      },
+      {
+        "title": "The Call of Cthulhu",
+        "number": "8",
+        "aliases": [
+          "Book 08 - The Call of Cthulhu"
+        ]
+      },
+      {
+        "title": "The White Tree",
+        "number": "9",
+        "aliases": [
+          "Book 09 - The White Tree"
+        ]
+      },
+      {
+        "title": "The Shadow Over Innsmouth",
+        "number": "10",
+        "aliases": [
+          "Book 10 - The Shadow Over Innsmouth"
+        ]
+      },
+      {
+        "title": "Dagon - War of Worlds",
+        "number": "11",
+        "aliases": [
+          "Book 11 - Dagon - War of Worlds",
+          "War of Worlds"
+        ]
+      },
+      {
+        "title": "The Horror at Red Hook",
+        "number": "12",
+        "aliases": [
+          "Book 12 - The Horror at Red Hook"
+        ]
+      },
+      {
+        "title": "Imprisoned with the Pharaohs",
+        "number": "13",
+        "aliases": [
+          "Book 13 - Imprisoned with the Pharaohs"
+        ]
+      },
+      {
+        "title": "The Brotherhood of the Beast",
+        "number": "14",
+        "aliases": [
+          "Book 14 - The Brotherhood of the Beast"
+        ]
+      },
+      {
+        "title": "Masks of Nyarlathotep",
+        "number": "15",
+        "aliases": [
+          "Book 15 - Masks of Nyarlathotep"
+        ]
+      },
+      {
+        "title": "The Shadow out of Time",
+        "number": "16",
+        "aliases": [
+          "Book 16 - The Shadow out of Time"
+        ]
+      },
+      {
+        "title": "The Whisperer in Darkness",
+        "number": "17",
+        "aliases": [
+          "Book 17 - The Whisperer in Darkness"
+        ]
+      },
+      {
+        "title": "The Dreams in the Witch House",
+        "number": "18",
+        "aliases": [
+          "Book 18 - The Dreams in the Witch House"
+        ]
+      },
+      {
+        "title": "The Haunter of the Dark",
+        "number": "19",
+        "aliases": [
+          "Book 19 - The Haunter of the Dark"
+        ]
+      },
+      {
+        "title": "Bad Medicine",
+        "number": "20",
+        "aliases": [
+          "Book 20 - Bad Medicine"
+        ]
+      },
+      {
+        "title": "Mad Science",
+        "number": "21",
+        "aliases": [
+          "Book 21 - Mad Science"
+        ]
+      },
+      {
+        "title": "A Solstice Carol",
+        "number": "22",
+        "aliases": [
+          "Book 22 - A Solstice Carol"
+        ]
+      },
+      {
+        "title": "The Lurking Fear",
+        "number": "23",
+        "aliases": [
+          "Book 23 - The Lurking Fear"
+        ]
+      },
+      {
+        "title": "The Curse of Yig",
+        "number": "24",
+        "aliases": [
+          "Book 24 - The Curse of Yig"
+        ]
+      },
+      {
+        "title": "The Horror in the Museum",
+        "number": "25",
+        "aliases": [
+          "Book 25 - The Horror in the Museum"
+        ]
+      },
+      {
+        "title": "Facts in the Case of M. Valdemar",
+        "number": "26",
+        "aliases": [
+          "Book 26 - Facts in the Case of M. Valdemar"
+        ]
+      },
+      {
+        "title": "The Black Stone",
+        "number": "27",
+        "aliases": [
+          "Book 27 - The Black Stone"
+        ]
+      },
+      {
+        "title": "The Temple of Jupiter Ammon",
+        "number": "28",
+        "aliases": [
+          "Book 28 - The Temple of Jupiter Ammon"
+        ]
+      },
+      {
+        "title": "The Iron Maiden",
+        "number": "29",
+        "aliases": [
+          "Book 29 - TThe Iron Maiden",
+          "TThe Iron Maiden"
+        ]
+      },
+      {
+        "title": "The Temple",
+        "number": "30",
+        "aliases": [
+          "Book 30 - The Temple"
+        ]
+      },
+      {
+        "title": "The Thing on the Doorstep",
+        "number": "31",
+        "aliases": [
+          "Book 31 - The Thing on the Doorstep"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Saga of Musashi Miyamoto",
+    "author": "David Kirk",
+    "books": [
+      {
+        "title": "Child of Vengeance",
+        "number": "1",
+        "aliases": [
+          "Saga of Musashi Miyamoto - Book 01 - Child of Vengeance"
+        ]
+      },
+      {
+        "title": "Sword of Honor",
+        "number": "2",
+        "aliases": [
+          "Saga of Musashi Miyamoto - Book 02 - Sword of Honor"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Howl's Castle",
+    "author": "Diana Wynne Jones",
+    "books": [
+      {
+        "title": "Howl's Moving Castle",
+        "number": "1"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "books": [
+      {
+        "title": "The Hitchhiker's Guide to the Galaxy",
+        "number": "1",
+        "aliases": [
+          "Hitchhikers Guide To The Galaxy"
+        ]
+      },
+      {
+        "title": "The Restaurant at the End of the Universe",
+        "number": "2",
+        "aliases": [
+          "Restaurant At The End Of The Universe"
+        ]
+      },
+      {
+        "title": "Life, the Universe, and Everything",
+        "number": "3",
+        "aliases": [
+          "Life The Universe And Everything"
+        ]
+      },
+      {
+        "title": "So Long, and Thanks for All the Fish",
+        "number": "4",
+        "aliases": [
+          "So Long And Thanks For All The Fish"
+        ]
+      },
+      {
+        "title": "Mostly Harmless",
+        "number": "5"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Dune",
+    "author": "",
+    "books": [
+      {
+        "title": "Hunting Harkonnens",
+        "number": "1",
+        "aliases": [
+          "Dune 01 - Hunting Harkonnens"
+        ]
+      },
+      {
+        "title": "The Butlerian Jihad",
+        "number": "2",
+        "aliases": [
+          "Dune 02 - The Butlerian Jihad"
+        ]
+      },
+      {
+        "title": "Whipping Mek",
+        "number": "3",
+        "aliases": [
+          "Dune 03 - Whipping Mek"
+        ]
+      },
+      {
+        "title": "The Machine Crusade",
+        "number": "4",
+        "aliases": [
+          "Dune 04 - The Machine Crusade"
+        ]
+      },
+      {
+        "title": "The Faces of a Martyr",
+        "number": "5",
+        "aliases": [
+          "Dune 05 - The Faces of a Martyr"
+        ]
+      },
+      {
+        "title": "The Battle of Corrin",
+        "number": "6",
+        "aliases": [
+          "Dune 06 - The Battle of Corrin"
+        ]
+      },
+      {
+        "title": "Sisterhood of Dune",
+        "number": "7",
+        "aliases": [
+          "Dune 07 - Sisterhood of Dune"
+        ]
+      },
+      {
+        "title": "Mentats of Dune",
+        "number": "8",
+        "aliases": [
+          "Dune 08 - Mentats of Dune"
+        ]
+      },
+      {
+        "title": "Red Plague",
+        "number": "9",
+        "aliases": [
+          "Dune 09 - Red Plague"
+        ]
+      },
+      {
+        "title": "Navigators of Dune",
+        "number": "10",
+        "aliases": [
+          "Dune 10 - Navigators of Dune"
+        ]
+      },
+      {
+        "title": "House Atreides",
+        "number": "11",
+        "aliases": [
+          "Dune 11 - House Atreides"
+        ]
+      },
+      {
+        "title": "House Harkonnen",
+        "number": "12",
+        "aliases": [
+          "Dune 12 - House Harkonnen"
+        ]
+      },
+      {
+        "title": "House Corrino",
+        "number": "13",
+        "aliases": [
+          "Dune 13 - House Corrino"
+        ]
+      },
+      {
+        "title": "Wedding Silk",
+        "number": "14",
+        "aliases": [
+          "Dune 14 - Wedding Silk"
+        ]
+      },
+      {
+        "title": "Dune",
+        "number": "15",
+        "aliases": [
+          "Dune 15 - Dune"
+        ]
+      },
+      {
+        "title": "A Whisper of Caladan Seas",
+        "number": "16",
+        "aliases": [
+          "Dune 16 - A Whisper of Caladan Seas"
+        ]
+      },
+      {
+        "title": "Paul of Dune",
+        "number": "17",
+        "aliases": [
+          "Dune 17 - Paul of Dune"
+        ]
+      },
+      {
+        "title": "Dune Messiah",
+        "number": "18",
+        "aliases": [
+          "Dune 18 - Dune Messiah"
+        ]
+      },
+      {
+        "title": "The Winds of Dune",
+        "number": "19",
+        "aliases": [
+          "Dune 19 - The Winds of Dune"
+        ]
+      },
+      {
+        "title": "Children of Dune",
+        "number": "20",
+        "aliases": [
+          "Dune 20 - Children of Dune"
+        ]
+      },
+      {
+        "title": "God Emperor of Dune",
+        "number": "21",
+        "aliases": [
+          "Dune 21 - God Emperor of Dune"
+        ]
+      },
+      {
+        "title": "Heretics of Dune",
+        "number": "22",
+        "aliases": [
+          "Dune 22 - Heretics of Dune"
+        ]
+      },
+      {
+        "title": "Sea Child",
+        "number": "23",
+        "aliases": [
+          "Frank Herbert - Dune 23 - Sea Child"
+        ]
+      },
+      {
+        "title": "Chapterhouse Dune",
+        "number": "24",
+        "aliases": [
+          "Dune 24 - Chapterhouse Dune"
+        ]
+      },
+      {
+        "title": "Treasure in the Sand",
+        "number": "25",
+        "aliases": [
+          "Dune 25 - Treasure in the Sand"
+        ]
+      },
+      {
+        "title": "Hunters of Dune",
+        "number": "26",
+        "aliases": [
+          "Dune 26 - Hunters of Dune"
+        ]
+      },
+      {
+        "title": "Sandworms of Dune",
+        "number": "27",
+        "aliases": [
+          "Dune 27 - Sandworms of Dune"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "C. Auguste Dupin",
+    "author": "Edgar Allan Poe",
+    "books": [
+      {
+        "title": "The Murders in the Rue Morgue",
+        "number": "1",
+        "aliases": [
+          "C. Auguste Dupin - Book 01 - The Murders in the Rue Morgue"
+        ]
+      },
+      {
+        "title": "The Mystery of Marie Rogêt",
+        "number": "2",
+        "aliases": [
+          "C. Auguste Dupin - Book 02 - The Mystery of Marie Rogêt",
+          "El misterio de Maria Roget [The Mystery of Marie Rogêt]",
+          "The Mystery of Marie Rogêt"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Ready Player One",
+    "author": "Ernest Cline",
+    "books": [
+      {
+        "title": "Ready Player Two",
+        "number": "2"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Westeros",
+    "author": "George R. R. Martin",
+    "books": [
+      {
+        "title": "The Ice Dragon",
+        "number": "0",
+        "aliases": [
+          "George R. R. Martin - Westeros - Book 00 - The Ice Dragon"
+        ]
+      },
+      {
+        "title": "The Sons of the Dragon",
+        "number": "1",
+        "aliases": [
+          "Westeros - Book 01 - The Sons of the Dragon"
+        ]
+      },
+      {
+        "title": "The Rogue Prince",
+        "number": "2",
+        "aliases": [
+          "Westeros - Book 02 - The Rogue Prince"
+        ]
+      },
+      {
+        "title": "The Princess and the Queen",
+        "number": "3",
+        "aliases": [
+          "Westeros - Book 03 - The Princess and the Queen"
+        ]
+      },
+      {
+        "title": "Fire & Blood",
+        "number": "4",
+        "aliases": [
+          "Westeros - Book 04 - Fire & Blood"
+        ]
+      },
+      {
+        "title": "The Rise of the Dragon",
+        "number": "5",
+        "aliases": [
+          "Westeros - Book 05 - The Rise of the Dragon"
+        ]
+      },
+      {
+        "title": "A Knight of the Seven Kingdoms",
+        "number": "6"
+      },
+      {
+        "title": "The World of Ice & Fire",
+        "number": "7"
+      },
+      {
+        "title": "A Game of Thrones",
+        "number": "8",
+        "aliases": [
+          "A Song of Ice and Fire, Book 1: A Game of Thrones"
+        ]
+      },
+      {
+        "title": "A Clash of Kings",
+        "number": "9",
+        "aliases": [
+          "A Song of Ice and Fire, Book 2: A Clash of Kings"
+        ]
+      },
+      {
+        "title": "A Storm of Swords",
+        "number": "10",
+        "aliases": [
+          "A Song of Ice and Fire, Book 3: A Storm of Swords"
+        ]
+      },
+      {
+        "title": "A Feast for Crows",
+        "number": "11",
+        "aliases": [
+          "Westeros - Book 11 - A Feast for Crows"
+        ]
+      },
+      {
+        "title": "A Dance with Dragons",
+        "number": "12",
+        "aliases": [
+          "A Song of Ice and Fire, Book 5: A Dance With Dragons"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Wicked Years",
+    "author": "Gregory Maguire",
+    "books": [
+      {
+        "title": "Wicked",
+        "number": "1",
+        "aliases": [
+          "The Wicked Years, Vol. 1: Wicked, the Life and Times of the Wicked Witch of the West"
+        ]
+      },
+      {
+        "title": "Son of a Witch",
+        "number": "2",
+        "aliases": [
+          "The Wicked Years, Vol. 2: Son of a Witch"
+        ]
+      },
+      {
+        "title": "A Lion Among Men",
+        "number": "3",
+        "aliases": [
+          "The Wicked Years, Vol. 3: A Lion Among Men"
+        ]
+      },
+      {
+        "title": "Out of Oz",
+        "number": "4",
+        "aliases": [
+          "The Wicked Years, Vol. 4: Out of Oz"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Iliad & Odyssey",
+    "author": "Homer, Emily Wilson - translator",
+    "books": [
+      {
+        "title": "The Odyssey",
+        "number": "2"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Silo",
+    "author": "Hugh Howey",
+    "books": [
+      {
+        "title": "Wool",
+        "number": "1",
+        "aliases": [
+          "Wool: The Silo Saga, Book 1"
+        ]
+      },
+      {
+        "title": "Shift",
+        "number": "2",
+        "aliases": [
+          "Shift: The Silo Saga, Book 2"
+        ]
+      },
+      {
+        "title": "Dust",
+        "number": "3",
+        "aliases": [
+          "Dust: The Silo Saga, Book 3"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Robot, Empire & Foundation",
+    "author": "Isaac Asimov",
+    "books": [
+      {
+        "title": "I, Robot",
+        "number": "1"
+      },
+      {
+        "title": "Caves of Steel",
+        "number": "2",
+        "aliases": [
+          "The Caves of Steel"
+        ]
+      },
+      {
+        "title": "The Naked Sun",
+        "number": "3"
+      },
+      {
+        "title": "The Robots of Dawn",
+        "number": "4"
+      },
+      {
+        "title": "Robots and Empire",
+        "number": "5"
+      },
+      {
+        "title": "The Currents of Space",
+        "number": "6"
+      },
+      {
+        "title": "The Stars, Like Dust",
+        "number": "7"
+      },
+      {
+        "title": "Pebble in the Sky",
+        "number": "8"
+      },
+      {
+        "title": "Prelude to Foundation",
+        "number": "9"
+      },
+      {
+        "title": "Forward the Foundation",
+        "number": "10",
+        "aliases": [
+          "Foward the Foundation"
+        ]
+      },
+      {
+        "title": "Foundation",
+        "number": "11"
+      },
+      {
+        "title": "Foundation and Empire",
+        "number": "12"
+      },
+      {
+        "title": "Second Foundation",
+        "number": "13"
+      },
+      {
+        "title": "Foundation's Edge",
+        "number": "14"
+      },
+      {
+        "title": "Foundation and Earth",
+        "number": "15"
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Harry Potter (Full-Cast Editions)",
+    "author": "J.K. Rowling",
+    "books": [
+      {
+        "title": "Harry Potter and the Sorcerer’s Stone (Full-Cast Edition)",
+        "number": "1"
+      },
+      {
+        "title": "Harry Potter and the Chamber of Secrets (Full-Cast Edition)",
+        "number": "2"
+      },
+      {
+        "title": "Harry Potter and the Prisoner of Azkaban (Full-Cast Edition)",
+        "number": "3"
+      },
+      {
+        "title": "Harry Potter and the Goblet of Fire (Full-Cast Edition)",
+        "number": "4"
+      },
+      {
+        "title": "Harry Potter and the Order of the Phoenix (Full-Cast Edition)",
+        "number": "5"
+      },
+      {
+        "title": "Harry Potter and the Half-Blood Prince (Full-Cast Edition)",
+        "number": "6"
+      },
+      {
+        "title": "Harry Potter and the Deathly Hallows (Full-Cast Edition)",
+        "number": "7"
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "James Bond",
+    "author": "",
+    "note": "Fleming's 14 books in publication order, then the continuation novels (Amis, Gardner, Benson, Faulks)",
+    "books": [
+      {
+        "title": "Casino Royale",
+        "number": "1"
+      },
+      {
+        "title": "Live and Let Die",
+        "number": "2"
+      },
+      {
+        "title": "Moonraker",
+        "number": "3"
+      },
+      {
+        "title": "Diamonds Are Forever",
+        "number": "4"
+      },
+      {
+        "title": "From Russia with Love",
+        "number": "5"
+      },
+      {
+        "title": "Dr. No",
+        "number": "6"
+      },
+      {
+        "title": "Goldfinger",
+        "number": "7"
+      },
+      {
+        "title": "For Your Eyes Only",
+        "number": "8"
+      },
+      {
+        "title": "Thunderball",
+        "number": "9"
+      },
+      {
+        "title": "The Spy Who Loved Me",
+        "number": "10"
+      },
+      {
+        "title": "On Her Majesty's Secret Service",
+        "number": "11"
+      },
+      {
+        "title": "You Only Live Twice",
+        "number": "12"
+      },
+      {
+        "title": "The Man with the Golden Gun",
+        "number": "13"
+      },
+      {
+        "title": "Octopussy",
+        "number": "14",
+        "aliases": [
+          "Octopussy and The Living Daylights"
+        ]
+      },
+      {
+        "title": "Colonel Sun",
+        "number": "15"
+      },
+      {
+        "title": "For Special Services",
+        "number": "16"
+      },
+      {
+        "title": "Nobody Lives Forever",
+        "number": "17"
+      },
+      {
+        "title": "No Deals, Mr. Bond",
+        "number": "18"
+      },
+      {
+        "title": "Scorpius",
+        "number": "19"
+      },
+      {
+        "title": "Licence to Kill",
+        "number": "20"
+      },
+      {
+        "title": "Death Is Forever",
+        "number": "21"
+      },
+      {
+        "title": "Never Send Flowers",
+        "number": "22"
+      },
+      {
+        "title": "GoldenEye",
+        "number": "23"
+      },
+      {
+        "title": "Cold",
+        "number": "24"
+      },
+      {
+        "title": "Tomorrow Never Dies",
+        "number": "25"
+      },
+      {
+        "title": "High Time to Kill",
+        "number": "26"
+      },
+      {
+        "title": "The World Is Not Enough",
+        "number": "27"
+      },
+      {
+        "title": "Never Dream of Dying",
+        "number": "28"
+      },
+      {
+        "title": "Die Another Day",
+        "number": "29"
+      },
+      {
+        "title": "The Man with the Red Tattoo",
+        "number": "30"
+      },
+      {
+        "title": "Devil May Care",
+        "number": "31"
+      }
+    ]
+  },
+  {
+    "name": "The Asian Saga",
+    "author": "James Clavell",
+    "note": "Chronological (story) order",
+    "books": [
+      {
+        "title": "Shōgun",
+        "number": "1",
+        "aliases": [
+          "Shogun"
+        ]
+      },
+      {
+        "title": "Tai-Pan",
+        "number": "2"
+      },
+      {
+        "title": "Gai-Jin",
+        "number": "3"
+      },
+      {
+        "title": "King Rat",
+        "number": "4"
+      },
+      {
+        "title": "Noble House",
+        "number": "5"
+      },
+      {
+        "title": "Whirlwind",
+        "number": "6"
+      }
+    ]
+  },
+  {
+    "name": "Leatherstocking Tales",
+    "author": "James Fenimore Cooper",
+    "books": [
+      {
+        "title": "The Deerslayer",
+        "number": "1"
+      },
+      {
+        "title": "The Last of the Mohicans",
+        "number": "2"
+      },
+      {
+        "title": "The Pioneers",
+        "number": "4"
+      },
+      {
+        "title": "The Prairie",
+        "number": "5"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Jason Bourne",
+    "author": "",
+    "note": "Ludlum, then Van Lustbader, then Freeman, in publication order",
+    "books": [
+      {
+        "title": "The Bourne Identity",
+        "number": "1"
+      },
+      {
+        "title": "The Bourne Supremacy",
+        "number": "2"
+      },
+      {
+        "title": "The Bourne Ultimatum",
+        "number": "3"
+      },
+      {
+        "title": "The Bourne Legacy",
+        "number": "4"
+      },
+      {
+        "title": "The Bourne Betrayal",
+        "number": "5"
+      },
+      {
+        "title": "The Bourne Sanction",
+        "number": "6"
+      },
+      {
+        "title": "The Bourne Deception",
+        "number": "7"
+      },
+      {
+        "title": "The Bourne Objective",
+        "number": "8"
+      },
+      {
+        "title": "The Bourne Dominion",
+        "number": "9"
+      },
+      {
+        "title": "The Bourne Imperative",
+        "number": "10"
+      },
+      {
+        "title": "The Bourne Retribution",
+        "number": "11"
+      },
+      {
+        "title": "The Bourne Ascendancy",
+        "number": "12"
+      },
+      {
+        "title": "The Bourne Enigma",
+        "number": "13"
+      },
+      {
+        "title": "The Bourne Initiative",
+        "number": "14"
+      },
+      {
+        "title": "The Bourne Evolution",
+        "number": "15"
+      },
+      {
+        "title": "The Bourne Treachery",
+        "number": "16"
+      },
+      {
+        "title": "The Bourne Sacrifice",
+        "number": "17"
+      },
+      {
+        "title": "The Bourne Defiance",
+        "number": "18"
+      }
+    ]
+  },
+  {
+    "name": "Dr. Gideon Fell",
+    "author": "John Dickson Carr",
+    "books": [
+      {
+        "title": "The Black Spectacles",
+        "number": "10",
+        "aliases": [
+          "Dr. Gideon Fell - Book 10 - The Black Spectacles"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Henri Bencolin",
+    "author": "John Dickson Carr",
+    "books": [
+      {
+        "title": "The Lost Gallows",
+        "number": "3",
+        "aliases": [
+          "Henri Bencolin - Book 03 - The Lost Gallows"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Sir Henry Merrivale",
+    "author": "John Dickson Carr",
+    "books": [
+      {
+        "title": "The White Priory Murders",
+        "number": "2",
+        "aliases": [
+          "Sir Henry Merrivale Book 02 - The White Priory Murders"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Jake Brigance",
+    "author": "John Grisham",
+    "books": [
+      {
+        "title": "A Time to Kill",
+        "number": "1",
+        "aliases": [
+          "A Time to Kill - Jake Brigance #01",
+          "Jake Brigance #01"
+        ]
+      },
+      {
+        "title": "The King of Torts",
+        "number": "2"
+      },
+      {
+        "title": "Sycamore Row",
+        "number": "3",
+        "aliases": [
+          "Jake Brigance #03",
+          "Sycamore Row - Jake Brigance #03"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Mitch McDeere",
+    "author": "John Grisham",
+    "books": [
+      {
+        "title": "The Firm",
+        "number": "1",
+        "aliases": [
+          "Mitch McDeere #01",
+          "The Firm - Mitch McDeere #01"
+        ]
+      },
+      {
+        "title": "The Exchange",
+        "number": "2",
+        "aliases": [
+          "Mitch McDeere #02",
+          "The Exchange - Mitch McDeere #02"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Cannery Row",
+    "author": "John Steinbeck",
+    "books": [
+      {
+        "title": "Cannery Row",
+        "number": "1"
+      },
+      {
+        "title": "Sweet Thursday",
+        "number": "2"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "The Ravenhood",
+    "author": "Kate Stewart",
+    "books": [
+      {
+        "title": "Flock",
+        "number": "1",
+        "aliases": [
+          "Flock (The Ravenhood #1) (Unabridged)"
+        ]
+      },
+      {
+        "title": "Exodus",
+        "number": "2",
+        "aliases": [
+          "Exodus (The Ravenhood #2) (Unabridged)"
+        ]
+      },
+      {
+        "title": "The Finish Line",
+        "number": "3",
+        "aliases": [
+          "The Finish Line (The Ravenhood #3) (Unabridged)"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Ravenhood Legacy",
+    "author": "Kate Stewart",
+    "books": [
+      {
+        "title": "One Last Rainy Day The Legacy of a Prince",
+        "number": "1",
+        "aliases": [
+          "One Last Rainy Day: The Legacy of a Prince (Ravenhood Legacy #1) (Unabridged)"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Mote in God's Eye",
+    "author": "Larry Niven",
+    "books": [
+      {
+        "title": "The Mote in God's Eye",
+        "number": "1"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Jack Reacher",
+    "author": "Lee Child",
+    "note": "Official order",
+    "books": [
+      {
+        "title": "Killing Floor",
+        "number": "1"
+      },
+      {
+        "title": "In Too Deep",
+        "number": "29"
+      }
+    ]
+  },
+  {
+    "name": "Alice in Wonderland",
+    "author": "Lewis Carroll",
+    "books": [
+      {
+        "title": "Alice's Adventures in Wonderland and Through the Looking Glass",
+        "number": "1-2"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "The Godfather",
+    "author": "Mario Puzo",
+    "books": [
+      {
+        "title": "The Godfather",
+        "number": "1"
+      },
+      {
+        "title": "The Sicilian",
+        "number": "2"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Gray Man",
+    "author": "Mark Greaney",
+    "books": [
+      {
+        "title": "The Gray Man",
+        "number": "1",
+        "aliases": [
+          "Book 01 - The Gray Man"
+        ]
+      },
+      {
+        "title": "On Target",
+        "number": "2",
+        "aliases": [
+          "Book 02 - On Target"
+        ]
+      },
+      {
+        "title": "Ballistic",
+        "number": "3",
+        "aliases": [
+          "Book 03 - Ballistic"
+        ]
+      },
+      {
+        "title": "Dead Eye",
+        "number": "4",
+        "aliases": [
+          "Book 04 - Dead Eye"
+        ]
+      },
+      {
+        "title": "Back Blast",
+        "number": "5",
+        "aliases": [
+          "Book 05 - Back Blast"
+        ]
+      },
+      {
+        "title": "Gunmetal Gray",
+        "number": "6",
+        "aliases": [
+          "Book 06 - Gunmetal Gray"
+        ]
+      },
+      {
+        "title": "Agent in Place",
+        "number": "7",
+        "aliases": [
+          "Book 07 - Agent in Place"
+        ]
+      },
+      {
+        "title": "Mission Critical",
+        "number": "8",
+        "aliases": [
+          "Book 08 - Mission Critical"
+        ]
+      },
+      {
+        "title": "One Minute Out",
+        "number": "9",
+        "aliases": [
+          "Book 09 - One Minute Out"
+        ]
+      },
+      {
+        "title": "Relentless",
+        "number": "10",
+        "aliases": [
+          "Book 10 - Relentless"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Twain's Tom and Huck",
+    "author": "Mark Twain",
+    "books": [
+      {
+        "title": "The Adventures of Tom Sawyer",
+        "number": "1"
+      },
+      {
+        "title": "Tom Sawyer Abroad",
+        "number": "3"
+      },
+      {
+        "title": "Huck Finn and Tom Sawyer Among the Indians",
+        "number": "5"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Dungeon Crawler Carl",
+    "author": "Matt Dinniman",
+    "note": "Official order",
+    "books": [
+      {
+        "title": "Dungeon Crawler Carl",
+        "number": "1"
+      },
+      {
+        "title": "Carl's Doomsday Scenario",
+        "number": "2"
+      },
+      {
+        "title": "The Dungeon Anarchist's Cookbook",
+        "number": "3"
+      },
+      {
+        "title": "The Gate of the Feral Gods",
+        "number": "4"
+      },
+      {
+        "title": "The Butcher's Masquerade",
+        "number": "5"
+      },
+      {
+        "title": "The Eye of the Bedlam Bride",
+        "number": "6"
+      },
+      {
+        "title": "This Inevitable Ruin",
+        "number": "7"
+      }
+    ]
+  },
+  {
+    "name": "Mike Ford",
+    "author": "Matthew Quirk",
+    "books": [
+      {
+        "title": "The 500",
+        "number": "1"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Jurassic Park",
+    "author": "Michael Crichton",
+    "books": [
+      {
+        "title": "Jurassic Park",
+        "number": "1"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "The Andromeda Strain",
+    "author": "Michael Crichton",
+    "books": [
+      {
+        "title": "The Andromeda Strain",
+        "number": "1"
+      },
+      {
+        "title": "The Andromeda Evolution",
+        "number": "2"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Slough House",
+    "author": "Mick Herron",
+    "books": [
+      {
+        "title": "Reconstruction",
+        "number": "0",
+        "aliases": [
+          "Slough House - 00 - Reconstruction\nSlough House\nSlough House - 01 - Slow Horses",
+          "Slow Horses"
+        ]
+      },
+      {
+        "title": "Slow Horses",
+        "number": "1",
+        "aliases": [
+          "Slough House\nSlough House\nSlough House - 01 - Slow Horses"
+        ]
+      },
+      {
+        "title": "Dead Lions",
+        "number": "2",
+        "aliases": [
+          "Slough House - 02 - Dead Lions"
+        ]
+      },
+      {
+        "title": "The List",
+        "number": "2.5",
+        "aliases": [
+          "Slough House - 02.5 - The List"
+        ]
+      },
+      {
+        "title": "Real Tigers",
+        "number": "3",
+        "aliases": [
+          "Slough House - 03 - Real Tigers"
+        ]
+      },
+      {
+        "title": "Spook Street",
+        "number": "4",
+        "aliases": [
+          "Slough House - 04 - Spook Street"
+        ]
+      },
+      {
+        "title": "London Rules",
+        "number": "5",
+        "aliases": [
+          "Slough House - 05 - London Rules"
+        ]
+      },
+      {
+        "title": "The Drop",
+        "number": "5.5",
+        "aliases": [
+          "Slough House - 05.5 - The Drop"
+        ]
+      },
+      {
+        "title": "Joe Country",
+        "number": "6",
+        "aliases": [
+          "Slough House - 06 - Joe Country"
+        ]
+      },
+      {
+        "title": "The Catch",
+        "number": "6.5",
+        "aliases": [
+          "Slough House - 06.5 - The Catch"
+        ]
+      },
+      {
+        "title": "Slough House",
+        "number": "7",
+        "aliases": [
+          "Slough House - 07 - Slough House"
+        ]
+      },
+      {
+        "title": "Bad Actors",
+        "number": "8",
+        "aliases": [
+          "Slough House - 08 - Bad Actors"
+        ]
+      },
+      {
+        "title": "Clown Town",
+        "number": "9",
+        "aliases": [
+          "Slough House - 09 - Clown Town"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Middle-earth",
+    "author": "",
+    "note": "Story order: First Age, Second Age, then The Hobbit and The Lord of the Rings",
+    "books": [
+      {
+        "title": "The Silmarillion",
+        "number": "1",
+        "aliases": [
+          "The Silmarilion"
+        ]
+      },
+      {
+        "title": "Beren and Lúthien",
+        "number": "1.1"
+      },
+      {
+        "title": "The Children of Húrin",
+        "number": "1.2"
+      },
+      {
+        "title": "The Fall of Gondolin",
+        "number": "1.3"
+      },
+      {
+        "title": "The Fall of Númenor",
+        "number": "2"
+      },
+      {
+        "title": "Unfinished Tales",
+        "number": "2.5"
+      },
+      {
+        "title": "The Hobbit",
+        "number": "3"
+      },
+      {
+        "title": "The Fellowship of the Ring",
+        "number": "4"
+      },
+      {
+        "title": "The Two Towers",
+        "number": "5"
+      },
+      {
+        "title": "The Return of the King",
+        "number": "6"
+      }
+    ],
+    "tieIns": [
+      {
+        "title": "Tales from the Perilous Realm"
+      },
+      {
+        "title": "The Adventures of Tom Bombadil"
+      },
+      {
+        "title": "The Book of Lost Tales, Part I"
+      },
+      {
+        "title": "The Book of Lost Tales, Part II"
+      },
+      {
+        "title": "Poems and Songs of Middle-Earth"
+      }
+    ]
+  },
+  {
+    "name": "Dodge",
+    "author": "Neal Stephenson",
+    "books": [
+      {
+        "title": "Reamde",
+        "number": "1"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "The Baroque Cycle",
+    "author": "Neal Stephenson",
+    "note": "Official order (Cryptonomicon is a loose companion set centuries later)",
+    "books": [
+      {
+        "title": "Quicksilver",
+        "number": "1"
+      },
+      {
+        "title": "The Confusion",
+        "number": "2"
+      },
+      {
+        "title": "The System of the World",
+        "number": "3"
+      }
+    ]
+  },
+  {
+    "name": "The Mongoliad",
+    "author": "Neal Stephenson",
+    "note": "Official order",
+    "books": [
+      {
+        "title": "The Mongoliad",
+        "number": "1",
+        "aliases": [
+          "The Mongoliad The Foreworld Saga, Book 1"
+        ]
+      },
+      {
+        "title": "The Mongoliad: Book Two",
+        "number": "2",
+        "aliases": [
+          "The Mongoliad The Foreworld Saga, Book 2"
+        ]
+      },
+      {
+        "title": "The Mongoliad: Book Three",
+        "number": "3",
+        "aliases": [
+          "The Mongoliad The Foreworld Saga, Book 3"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "The Sandman",
+    "author": "Neil Gaiman, Dirk Maggs",
+    "books": [
+      {
+        "title": "The Sandman",
+        "number": "1"
+      },
+      {
+        "title": "The Sandman: Act III",
+        "number": "3"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Ripley",
+    "author": "Patricia Highsmith",
+    "books": [
+      {
+        "title": "The Talented Mr. Ripley",
+        "number": "1",
+        "aliases": [
+          "Ripley - Book 01 - The Talented Mr. Ripley"
+        ]
+      },
+      {
+        "title": "Ripley Under Ground",
+        "number": "2",
+        "aliases": [
+          "Ripley - Book 02 - Ripley Under Ground",
+          "Ripley subterrâneo [Ripley Under Ground]"
+        ]
+      },
+      {
+        "title": "Ripley's Game",
+        "number": "3",
+        "aliases": [
+          "Ripley - Book 03 - Ripley's Game",
+          "Ripley’s Game"
+        ]
+      },
+      {
+        "title": "The Boy Who Followed Ripley",
+        "number": "4",
+        "aliases": [
+          "Ripley - Book 04 - The Boy Who Followed Ripley"
+        ]
+      },
+      {
+        "title": "Ripley Under Water",
+        "number": "5",
+        "aliases": [
+          "Ripley - Book 05 - Ripley Under Water"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Jaws",
+    "author": "Peter Benchley",
+    "books": [
+      {
+        "title": "Jaws",
+        "number": "1"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Last Templar",
+    "author": "Raymond Khoury",
+    "books": [
+      {
+        "title": "The Last Templar",
+        "number": "1",
+        "aliases": [
+          "Last Templar - Book 01 - The Last Templar"
+        ]
+      },
+      {
+        "title": "The Templar Salvation",
+        "number": "2",
+        "aliases": [
+          "Last Templar - Book 02 - The Templar Salvation"
+        ]
+      },
+      {
+        "title": "The Devil's Elixir",
+        "number": "3",
+        "aliases": [
+          "Last Templar - Book 03 - The Devil's Elixir"
+        ]
+      },
+      {
+        "title": "Rasputin's Shadow",
+        "number": "4",
+        "aliases": [
+          "Last Templar - Book 04 - Rasputin's Shadow"
+        ]
+      },
+      {
+        "title": "The End Game",
+        "number": "5",
+        "aliases": [
+          "Last Templar - Book 05 - The End Game"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Empyrean",
+    "author": "Rebecca Yarros",
+    "books": [
+      {
+        "title": "Iron Flame",
+        "number": "2"
+      },
+      {
+        "title": "Onyx Storm",
+        "number": "3"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Remembrance of Earth's Past",
+    "author": "",
+    "note": "Official order",
+    "books": [
+      {
+        "title": "The Three-Body Problem",
+        "number": "1"
+      },
+      {
+        "title": "The Dark Forest",
+        "number": "2"
+      },
+      {
+        "title": "Death's End",
+        "number": "3"
+      }
+    ]
+  },
+  {
+    "name": "Conan",
+    "author": "Robert E. Howard",
+    "books": [
+      {
+        "title": "The Frost Giant's Daughter",
+        "number": "1",
+        "aliases": [
+          "Conan - Book 01 - The Frost Giant's Daughter"
+        ]
+      },
+      {
+        "title": "The God in the Bowl",
+        "number": "2",
+        "aliases": [
+          "Conan - Book 02 - The God in the Bowl"
+        ]
+      },
+      {
+        "title": "The Tower of the Elephant",
+        "number": "3",
+        "aliases": [
+          "Conan - Book 03 - The Tower of the Elephant"
+        ]
+      },
+      {
+        "title": "Rogues in the House",
+        "number": "4",
+        "aliases": [
+          "Conan - Book 04 - Rogues in the House"
+        ]
+      },
+      {
+        "title": "The Hall of the Dead",
+        "number": "5",
+        "aliases": [
+          "Conan - Book 05 - The Hall of the Dead"
+        ]
+      },
+      {
+        "title": "The Hand of Nergal",
+        "number": "6",
+        "aliases": [
+          "Conan - Book 06 - The Hand of Nergal"
+        ]
+      },
+      {
+        "title": "Conan the Invincible",
+        "number": "7",
+        "aliases": [
+          "Conan - Book 07 - Conan the Invincible"
+        ]
+      },
+      {
+        "title": "Conan the Defender",
+        "number": "8",
+        "aliases": [
+          "Conan - Book 08 - Conan the Defender"
+        ]
+      },
+      {
+        "title": "Conan the Unconquered",
+        "number": "8",
+        "aliases": [
+          "Conan - Book 08 - Conan the Unconquered"
+        ]
+      },
+      {
+        "title": "Conan the Triumphant",
+        "number": "10",
+        "aliases": [
+          "Conan - Book 10 - Conan the Triumphant"
+        ]
+      },
+      {
+        "title": "Conan the Magnificent",
+        "number": "11",
+        "aliases": [
+          "Conan - Book 11 - Conan the Magnificent"
+        ]
+      },
+      {
+        "title": "Conan the Victorious",
+        "number": "12",
+        "aliases": [
+          "Conan - Book 12 - Conan the Victorious"
+        ]
+      },
+      {
+        "title": "Conan the Destroyer",
+        "number": "13",
+        "aliases": [
+          "Conan - Book 13 - Conan the Destroyer"
+        ]
+      },
+      {
+        "title": "Black Colossus",
+        "number": "14",
+        "aliases": [
+          "Conan - Book 14 - Black Colossus"
+        ]
+      },
+      {
+        "title": "Iron Shadows in the Moon",
+        "number": "15",
+        "aliases": [
+          " Iron Shadows in the Moon",
+          "Conan - Book 15 -  Iron Shadows in the Moon"
+        ]
+      },
+      {
+        "title": "Xuthal of the Dusk",
+        "number": "16",
+        "aliases": [
+          " Xuthal of the Dusk",
+          "Conan - Book 16 -  Xuthal of the Dusk"
+        ]
+      },
+      {
+        "title": "The Pool of the Black One",
+        "number": "17",
+        "aliases": [
+          " The Pool of the Black One",
+          "Conan - Book 17 -  The Pool of the Black One"
+        ]
+      },
+      {
+        "title": "A Witch Shall Be Born",
+        "number": "18",
+        "aliases": [
+          "Conan - Book 18 - A Witch Shall Be Born"
+        ]
+      },
+      {
+        "title": "The Vale of Lost Women",
+        "number": "19",
+        "aliases": [
+          "Conan - Book 19 - The Vale of Lost Women"
+        ]
+      },
+      {
+        "title": "Queen of the Black Coast",
+        "number": "20",
+        "aliases": [
+          "Conan - Book 20 - Queen of the Black Coast"
+        ]
+      },
+      {
+        "title": "The Devil in Iron",
+        "number": "21",
+        "aliases": [
+          "Conan - Book 21 - The Devil in Iron"
+        ]
+      },
+      {
+        "title": "The People of the Black Circle",
+        "number": "22",
+        "aliases": [
+          "Conan - Book 22 - The People of the Black Circle"
+        ]
+      },
+      {
+        "title": "Servants of Bit-Yakin",
+        "number": "23",
+        "aliases": [
+          "Conan - Book 23 - Servants of Bit-Yakin"
+        ]
+      },
+      {
+        "title": "Beyond the Black River",
+        "number": "24",
+        "aliases": [
+          "Conan - Book 24 - Beyond the Black River"
+        ]
+      },
+      {
+        "title": "Shadows in Zamboula",
+        "number": "25",
+        "aliases": [
+          "Conan - Book 25 - Shadows in Zamboula"
+        ]
+      },
+      {
+        "title": "Red Nails",
+        "number": "26",
+        "aliases": [
+          "Conan - Book 26 - Red Nails"
+        ]
+      },
+      {
+        "title": "The Phoenix on the Sword",
+        "number": "27",
+        "aliases": [
+          "Conan - Book 27 - The Phoenix on the Sword"
+        ]
+      },
+      {
+        "title": "The Scarlet Citadel",
+        "number": "28",
+        "aliases": [
+          "Conan - Book 28 - The Scarlet Citadel"
+        ]
+      },
+      {
+        "title": "The Hour of the Dragon",
+        "number": "29",
+        "aliases": [
+          "Conan - Book 29 - The Hour of the Dragon"
+        ]
+      },
+      {
+        "title": "Conan the Liberator",
+        "number": "30",
+        "aliases": [
+          "Conan - Book 30 - Conan the Liberator"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Wheel of Time",
+    "author": "Robert Jordan",
+    "books": [
+      {
+        "title": "New Spring",
+        "number": "0",
+        "aliases": [
+          "he Wheel of Time, Book 0: New Spring"
+        ]
+      },
+      {
+        "title": "The Eye of the World",
+        "number": "1",
+        "aliases": [
+          "The Wheel of Time, Book 1: The Eye of the World"
+        ]
+      },
+      {
+        "title": "The Great Hunt",
+        "number": "2",
+        "aliases": [
+          "The Wheel of Time, Book 2: The Great Hunt"
+        ]
+      },
+      {
+        "title": "The Dragon Reborn",
+        "number": "3",
+        "aliases": [
+          "The Wheel of Time, Book 3: The Dragon Reborn"
+        ]
+      },
+      {
+        "title": "The Shadow Rising",
+        "number": "4",
+        "aliases": [
+          "The Wheel of Time, Book 4: The Shadow Rising"
+        ]
+      },
+      {
+        "title": "The Fires of Heaven",
+        "number": "5",
+        "aliases": [
+          "The Wheel of Time, Book 5: The Fires of Heaven"
+        ]
+      },
+      {
+        "title": "Lord of Chaos",
+        "number": "6",
+        "aliases": [
+          "The Wheel of Time, Book 6: Lord of Chaos"
+        ]
+      },
+      {
+        "title": "A Crown of Swords",
+        "number": "7",
+        "aliases": [
+          "The Wheel of Time, Book 7: A Crown of Swords"
+        ]
+      },
+      {
+        "title": "The Path of Daggers",
+        "number": "8",
+        "aliases": [
+          "The Wheel of Time, Book 8: The Path of Daggers"
+        ]
+      },
+      {
+        "title": "Winter's Heart",
+        "number": "9",
+        "aliases": [
+          "The Wheel of Time, Book 9: Winter's Heart"
+        ]
+      },
+      {
+        "title": "Crossroads of Twilight",
+        "number": "10",
+        "aliases": [
+          "The Wheel of Time, Book 10: Crossroads of Twilight"
+        ]
+      },
+      {
+        "title": "Knife of Dreams",
+        "number": "11",
+        "aliases": [
+          "The Wheel of Time, Book 11: Knife of Dreams"
+        ]
+      },
+      {
+        "title": "The Gathering Storm",
+        "number": "12",
+        "aliases": [
+          "The Wheel of Time, Book 12: The Gathering Storm"
+        ]
+      },
+      {
+        "title": "Towers of Midnight",
+        "number": "13",
+        "aliases": [
+          "The Wheel of Time, Book 13: Towers of Midnight"
+        ]
+      },
+      {
+        "title": "A Memory of Light",
+        "number": "14",
+        "aliases": [
+          "The Wheel of Time, Book 14: A Memory of Light"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "A Court of Thorns and Roses",
+    "author": "Sarah J. Maas",
+    "books": [
+      {
+        "title": "A Court of Mist and Fury",
+        "number": "2"
+      },
+      {
+        "title": "A Court of Wings and Ruin",
+        "number": "3"
+      },
+      {
+        "title": "A Court of Frost and Starlight",
+        "number": "4"
+      },
+      {
+        "title": "A Court of Silver Flames",
+        "number": "5"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Sherlock Holmes",
+    "author": "Sir Arthur Conan Doyle",
+    "books": [
+      {
+        "title": "A Study in Scarlet",
+        "number": "1",
+        "aliases": [
+          "Sherlock Holmes - Book 01 - A Study in Scarlet"
+        ]
+      },
+      {
+        "title": "The Gloria Scott",
+        "number": "2",
+        "aliases": [
+          "Sherlock Holmes - Book 02 - The Gloria Scott"
+        ]
+      },
+      {
+        "title": "The Musgrave Ritual",
+        "number": "3",
+        "aliases": [
+          "Sherlock Holmes - Book 03 - The Musgrave Ritual",
+          "Sherlock Holmes: The Adventure of the Musgrave Ritual"
+        ]
+      },
+      {
+        "title": "The Speckled Band",
+        "number": "4",
+        "aliases": [
+          "Sherlock Holmes - Book 04 - The Speckled Band"
+        ]
+      },
+      {
+        "title": "The Resident Patient",
+        "number": "5",
+        "aliases": [
+          "Sherlock Holmes - Book 05 - The Resident Patient"
+        ]
+      },
+      {
+        "title": "The Red-Headed League",
+        "number": "6",
+        "aliases": [
+          "Sherlock Holmes - Book 06 - The Red-Headed League"
+        ]
+      },
+      {
+        "title": "The Adventure of the Blue Carbuncle",
+        "number": "7",
+        "aliases": [
+          "Sherlock Holmes - Book 07 - The Adventure of the Blue Carbuncle"
+        ]
+      },
+      {
+        "title": "The Adventure of the Engineer’s Thumb",
+        "number": "8",
+        "aliases": [
+          "Sherlock Holmes - Book 08 - The Adventure of the Engineer’s Thumb",
+          "The Adventure of the Engineer's Thumb"
+        ]
+      },
+      {
+        "title": "The Man with the Twisted Lip",
+        "number": "9",
+        "aliases": [
+          "Sherlock Holmes - Book 09 - The Man with the Twisted Lip"
+        ]
+      },
+      {
+        "title": "The Adventure of the Noble Bachelor",
+        "number": "10",
+        "aliases": [
+          "Sherlock Holmes - Book 10 - The Adventure of the Noble Bachelor"
+        ]
+      },
+      {
+        "title": "The Adventure of the Beryl Coronet",
+        "number": "11",
+        "aliases": [
+          "Sherlock Holmes - Book 11 - The Adventure of the Beryl Coronet"
+        ]
+      },
+      {
+        "title": "The Adventure of the Copper Beeches",
+        "number": "12",
+        "aliases": [
+          "Sherlock Holmes - Book 12 - The Adventure of the Copper Beeches"
+        ]
+      },
+      {
+        "title": "The Adventure of the Cardboard Box",
+        "number": "13",
+        "aliases": [
+          "Sherlock Holmes - Book 13 - The Adventure of the Cardboard Box"
+        ]
+      },
+      {
+        "title": "The Adventure of the Yellow Face",
+        "number": "14",
+        "aliases": [
+          "Sherlock Holmes - Book 14 - The Adventure of the Yellow Face"
+        ]
+      },
+      {
+        "title": "The Adventure of the Stockbroker’s Clerk",
+        "number": "15",
+        "aliases": [
+          "Sherlock Holmes - Book 15 - The Adventure of the Stockbroker’s Clerk",
+          "Sherlock Holmes: The Adventure of the Stockbroker’s Clerk"
+        ]
+      },
+      {
+        "title": "The Boscombe Valley Mystery",
+        "number": "16",
+        "aliases": [
+          "Sherlock Holmes - Book 16 - The Boscombe Valley Mystery"
+        ]
+      },
+      {
+        "title": "A Case of Identity",
+        "number": "17",
+        "aliases": [
+          "A case of identity",
+          "Sherlock Holmes - Book 17 - A Case of Identity"
+        ]
+      },
+      {
+        "title": "The Five Orange Pips",
+        "number": "18",
+        "aliases": [
+          "Sherlock Holmes - Book 18 - The Five Orange Pips"
+        ]
+      },
+      {
+        "title": "Silver Blaze",
+        "number": "19",
+        "aliases": [
+          "Sherlock Holmes - Book 19 - Silver Blaze"
+        ]
+      },
+      {
+        "title": "The Adventure of the Reigate Squire",
+        "number": "20",
+        "aliases": [
+          "Sherlock Holmes - Book 20 - The Adventure of the Reigate Squire"
+        ]
+      },
+      {
+        "title": "The Adventure of the Crooked Man",
+        "number": "21",
+        "aliases": [
+          "Sherlock Holmes - Book 21 - The Adventure of the Crooked Man"
+        ]
+      },
+      {
+        "title": "The Adventure of the Greek Interpreter",
+        "number": "22",
+        "aliases": [
+          "Sherlock Holmes - Book 22 - The Adventure of the Greek Interpreter"
+        ]
+      },
+      {
+        "title": "The Adventure of the Naval Treaty",
+        "number": "23",
+        "aliases": [
+          "Sherlock Holmes - Book 23 - The Adventure of the Naval Treaty"
+        ]
+      },
+      {
+        "title": "The Adventure of the Final Problem",
+        "number": "24",
+        "aliases": [
+          "Sherlock Holmes - Book 24 - The Adventure of the Final Problem"
+        ]
+      },
+      {
+        "title": "The Adventure of the Empty House",
+        "number": "25",
+        "aliases": [
+          "Sherlock Holmes - Book 25 - The Adventure of the Empty House",
+          "Sherlock Holmes: The Adventure of the Empty House"
+        ]
+      },
+      {
+        "title": "The Adventure of the Norwood Builder",
+        "number": "26",
+        "aliases": [
+          "Sherlock Holmes - Book 26 - The Adventure of the Norwood Builder"
+        ]
+      },
+      {
+        "title": "The Adventure of the Dancing Men",
+        "number": "27",
+        "aliases": [
+          "Sherlock Holmes - Book 27 - The Adventure of the Dancing Men"
+        ]
+      },
+      {
+        "title": "The Adventure of the Solitary Cyclist",
+        "number": "28",
+        "aliases": [
+          "Sherlock Holmes - Book 28 - The Adventure of the Solitary Cyclist"
+        ]
+      },
+      {
+        "title": "The Adventure of the Priory School",
+        "number": "29",
+        "aliases": [
+          "Sherlock Holmes - Book 29 - The Adventure of the Priory School",
+          "Sherlock Holmes: The Adventure of the Priory School"
+        ]
+      },
+      {
+        "title": "The Adventure of Black Peter",
+        "number": "30",
+        "aliases": [
+          "Sherlock Holmes - Book 30 - The Adventure of Black Peter"
+        ]
+      },
+      {
+        "title": "The Adventure of Charles Augustus Milverton",
+        "number": "31",
+        "aliases": [
+          "Sherlock Holmes - Book 31 - The Adventure of Charles Augustus Milverton"
+        ]
+      },
+      {
+        "title": "The Adventure of the Six Napoleons",
+        "number": "32",
+        "aliases": [
+          "Sherlock Holmes - Book 32 - The Adventure of the Six Napoleons"
+        ]
+      },
+      {
+        "title": "The Adventure of the Three Students",
+        "number": "33",
+        "aliases": [
+          "Sherlock Holmes - Book 33 - The Adventure of the Three Students"
+        ]
+      },
+      {
+        "title": "The Adventure of the Golden Pince-Nez",
+        "number": "34",
+        "aliases": [
+          "Sherlock Holmes - Book 34 - The Adventure of the Golden Pince-Nez"
+        ]
+      },
+      {
+        "title": "The Adventure of the Missing Three-Quarter",
+        "number": "35",
+        "aliases": [
+          "Sherlock Holmes - Book 35 - The Adventure of the Missing Three-Quarter"
+        ]
+      },
+      {
+        "title": "The Adventure of the Abbey Grange",
+        "number": "36",
+        "aliases": [
+          "Sherlock Holmes - Book 36 - The Adventure of the Abbey Grange"
+        ]
+      },
+      {
+        "title": "The Adventure of the Second Stain",
+        "number": "37",
+        "aliases": [
+          "Sherlock Holmes - Book 37 - The Adventure of the Second Stain"
+        ]
+      },
+      {
+        "title": "The Valley of Fear",
+        "number": "38",
+        "aliases": [
+          "Sherlock Holmes - Book 38 - The Valley of Fear"
+        ]
+      },
+      {
+        "title": "Wisteria Lodge",
+        "number": "39",
+        "aliases": [
+          "Sherlock Holmes - Book 39 - Wisteria Lodge",
+          "The Adventure of Wisteria Lodge"
+        ]
+      },
+      {
+        "title": "The Adventure of the Bruce-Partington Plans",
+        "number": "40",
+        "aliases": [
+          "Sherlock Holmes - Book 40 - The Adventure of the Bruce-Partington Plans"
+        ]
+      },
+      {
+        "title": "The Adventure of the Devil’s Foot",
+        "number": "41",
+        "aliases": [
+          "Sherlock Holmes - Book 41 - The Adventure of the Devil’s Foot",
+          "The Adventure of the Devil's Foot"
+        ]
+      },
+      {
+        "title": "The Adventure of the Red Circle",
+        "number": "42",
+        "aliases": [
+          "Sherlock Holmes - Book 42 - The Adventure of the Red Circle"
+        ]
+      },
+      {
+        "title": "The Disappearance of Lady Frances Carfax",
+        "number": "43",
+        "aliases": [
+          "Sherlock Holmes - Book 43 - The Disappearance of Lady Frances Carfax"
+        ]
+      },
+      {
+        "title": "The Adventure of the Dying Detective",
+        "number": "44",
+        "aliases": [
+          "Sherlock Holmes - Book 44 - The Adventure of the Dying Detective"
+        ]
+      },
+      {
+        "title": "The Adventure of the Mazarin Stone",
+        "number": "45",
+        "aliases": [
+          "Sherlock Holmes - Book 45 - The Adventure of the Mazarin Stone"
+        ]
+      },
+      {
+        "title": "The Problem of Thor Bridge",
+        "number": "46",
+        "aliases": [
+          "Sherlock Holmes - Book 46 - The Problem of Thor Bridge"
+        ]
+      },
+      {
+        "title": "The Adventure of the Illustrious Client",
+        "number": "47",
+        "aliases": [
+          "Sherlock Holmes - Book 47 - The Adventure of the Illustrious Client"
+        ]
+      },
+      {
+        "title": "The Adventure of the Blanched Soldier",
+        "number": "48",
+        "aliases": [
+          "Sherlock Holmes - Book 48 - The Adventure of the Blanched Soldier"
+        ]
+      },
+      {
+        "title": "The Adventure of the Lion’s Mane",
+        "number": "49",
+        "aliases": [
+          "Sherlock Holmes - Book 49 - The Adventure of the Lion’s Mane",
+          "The Adventure of the Lion's Mane"
+        ]
+      },
+      {
+        "title": "The Adventure of the Three Gables",
+        "number": "50",
+        "aliases": [
+          "Sherlock Holmes - Book 50 - The Adventure of the Three Gables"
+        ]
+      },
+      {
+        "title": "The Adventure of the Sussex Vampire",
+        "number": "51",
+        "aliases": [
+          "Sherlock Holmes - Book 51 - The Adventure of the Sussex Vampire"
+        ]
+      },
+      {
+        "title": "The Adventure of the Three Garridebs",
+        "number": "52",
+        "aliases": [
+          "Sherlock Holmes - Book 52 - The Adventure of the Three Garridebs"
+        ]
+      },
+      {
+        "title": "The Adventure of the Veiled Lodger",
+        "number": "53",
+        "aliases": [
+          "Sherlock Holmes - Book 53 - The Adventure of the Veiled Lodger"
+        ]
+      },
+      {
+        "title": "The Adventure of Shoscombe Old Place",
+        "number": "54",
+        "aliases": [
+          "Sherlock Holmes - Book 54 - The Adventure of Shoscombe Old Place"
+        ]
+      },
+      {
+        "title": "The Adventure of the Retired Colourman",
+        "number": "55",
+        "aliases": [
+          "Sherlock Holmes - Book 55 - The Adventure of the Retired Colourman"
+        ]
+      },
+      {
+        "title": "His Last Bow",
+        "number": "56",
+        "aliases": [
+          "Sherlock Holmes - Book 56 - His Last Bow"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Bill Hodges Trilogy",
+    "author": "Stephen King",
+    "books": [
+      {
+        "title": "Mr. Mercedes",
+        "number": "1"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "Holly Gibney",
+    "author": "Stephen King",
+    "books": [
+      {
+        "title": "The Outsider",
+        "number": "1"
+      },
+      {
+        "title": "If It Bleeds",
+        "number": "2"
+      },
+      {
+        "title": "Holly",
+        "number": "3"
+      },
+      {
+        "title": "Never Flinch",
+        "number": "4"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "The Desperation",
+    "author": "Stephen King",
+    "books": [
+      {
+        "title": "Desperation",
+        "number": "1",
+        "aliases": [
+          "The Desperation - Book 1 - Desperation"
+        ]
+      },
+      {
+        "title": "The Regulators",
+        "number": "2",
+        "aliases": [
+          "The Desperation - Book 2 - The Regulators"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Overlook",
+    "author": "Stephen King",
+    "books": [
+      {
+        "title": "The Shining",
+        "number": "1"
+      },
+      {
+        "title": "Doctor Sleep",
+        "number": "2"
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Cotton Malone",
+    "author": "Steve Berry",
+    "books": [
+      {
+        "title": "The Templar Legacy",
+        "number": "1",
+        "aliases": [
+          "Cotton Malone - Book 01 - The Templar Legacy"
+        ]
+      },
+      {
+        "title": "The Alexandria Link",
+        "number": "2",
+        "aliases": [
+          "Cotton Malone - Book 02 - The Alexandria Link"
+        ]
+      },
+      {
+        "title": "The Venetian Betrayal",
+        "number": "3",
+        "aliases": [
+          "Cotton Malone - Book 03 - The Venetian Betrayal"
+        ]
+      },
+      {
+        "title": "The Charlemagne Pursuit",
+        "number": "4",
+        "aliases": [
+          "Cotton Malone - Book 04 - The Charlemagne Pursuit"
+        ]
+      },
+      {
+        "title": "The Paris Vendetta",
+        "number": "5",
+        "aliases": [
+          "Cotton Malone - Book 05 - The Paris Vendetta"
+        ]
+      },
+      {
+        "title": "The Emperor's Tomb",
+        "number": "6",
+        "aliases": [
+          "Cotton Malone - Book 06 - The Emperor's Tomb"
+        ]
+      },
+      {
+        "title": "The Jefferson Key",
+        "number": "7",
+        "aliases": [
+          "Cotton Malone - Book 07 - The Jefferson Key"
+        ]
+      },
+      {
+        "title": "The King's Deception",
+        "number": "8",
+        "aliases": [
+          "Cotton Malone - Book 08 - The King's Deception"
+        ]
+      },
+      {
+        "title": "The Lincoln Myth",
+        "number": "9",
+        "aliases": [
+          "Cotton Malone - Book 09 - The Lincoln Myth"
+        ]
+      },
+      {
+        "title": "The Patriot Threat",
+        "number": "10",
+        "aliases": [
+          "Cotton Malone - Book 10 - The Patriot Threat"
+        ]
+      },
+      {
+        "title": "The 14th Colony",
+        "number": "11",
+        "aliases": [
+          "Cotton Malone - Book 11 - The 14th Colony"
+        ]
+      },
+      {
+        "title": "The Lost Order",
+        "number": "12",
+        "aliases": [
+          "Cotton Malone - Book 12 - The Lost Order"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Millennium Series",
+    "author": "Stieg Larsson",
+    "books": [
+      {
+        "title": "The Girl With The Dragon Tattoo",
+        "number": "1",
+        "aliases": [
+          "Book 01 - The Girl With The Dragon Tattoo",
+          "The Girl with the Dragon Tattoo"
+        ]
+      },
+      {
+        "title": "The Girl Who Played with Fire",
+        "number": "2",
+        "aliases": [
+          "Book 02 - The Girl Who Played with Fire"
+        ]
+      },
+      {
+        "title": "The Girl Who Kicked the Hornet's Nest",
+        "number": "3",
+        "aliases": [
+          "Book 03 - The Girl Who Kicked the Hornet's Nest"
+        ]
+      },
+      {
+        "title": "The Girl In The Spider's Web",
+        "number": "4"
+      },
+      {
+        "title": "The Girl Who Takes an Eye for an Eye",
+        "number": "5",
+        "aliases": [
+          "Book 05 - The Girl Who Takes an Eye for an Eye"
+        ]
+      },
+      {
+        "title": "The Girl Who Lived Twice",
+        "number": "6",
+        "aliases": [
+          "Book 06 - The Girl Who Lived Twice"
+        ]
+      },
+      {
+        "title": "The Girl in the Eagle's Talons",
+        "number": "7",
+        "aliases": [
+          "Book 07 - The Girl in the Eagle's Talons"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "books": [
+      {
+        "title": "The Hunger Games",
+        "number": "1"
+      },
+      {
+        "title": "Catching Fire",
+        "number": "2"
+      },
+      {
+        "title": "Mockingjay",
+        "number": "3"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "The Chronicles of Narnia",
+    "author": "",
+    "books": [
+      {
+        "title": "The Magician's Nephew",
+        "number": "1",
+        "aliases": [
+          "Chronicles of Narnia (Audio Drama)"
+        ]
+      },
+      {
+        "title": "The Lion, The Witch and The Wardrobe",
+        "number": "2",
+        "aliases": [
+          "Chronicles of Narnia (Audio Drama)"
+        ]
+      },
+      {
+        "title": "The Horse and His Boy",
+        "number": "3",
+        "aliases": [
+          "Chronicles of Narnia (Audio Drama)"
+        ]
+      },
+      {
+        "title": "Prince Caspian",
+        "number": "4",
+        "aliases": [
+          "Chronicles of Narnia (Audio Drama)"
+        ]
+      },
+      {
+        "title": "The Voyage of the Dawn Treader",
+        "number": "5",
+        "aliases": [
+          "Chronicles of Narnia (Audio Drama)"
+        ]
+      },
+      {
+        "title": "The Silver Chair",
+        "number": "6",
+        "aliases": [
+          "Chronicles of Narnia (Audio Drama)"
+        ]
+      },
+      {
+        "title": "The Last Battle",
+        "number": "7",
+        "aliases": [
+          "Chronicles of Narnia (Audio Drama)"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Hannibal Lecter Series",
+    "author": "Thomas Harris",
+    "books": [
+      {
+        "title": "Hannibal Rising",
+        "number": "0.5"
+      },
+      {
+        "title": "Red Dragon",
+        "number": "1"
+      },
+      {
+        "title": "The Silence of the Lambs",
+        "number": "2"
+      },
+      {
+        "title": "Hannibal",
+        "number": "3"
+      }
+    ],
+    "note": "Official order (Audible)"
+  },
+  {
+    "name": "He Who Fights with Monsters",
+    "author": "Travis Deverell",
+    "books": [
+      {
+        "title": "He Who Fights with Monsters",
+        "number": "1",
+        "aliases": [
+          "Book 01 - He Who Fights with Monsters"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "The Earthsea Quartet",
+    "author": "Ursula K. Le Guin",
+    "books": [
+      {
+        "title": "A Wizard of Earthsea",
+        "number": "1",
+        "aliases": [
+          "Book 01 - A Wizard of Earthsea"
+        ]
+      },
+      {
+        "title": "The Tombs of Atuan",
+        "number": "2",
+        "aliases": [
+          "Book 02 - The Tombs of Atuan"
+        ]
+      },
+      {
+        "title": "The Farthest Shore",
+        "number": "3",
+        "aliases": [
+          "Book 03 - The Farthest Shore"
+        ]
+      },
+      {
+        "title": "Tehanu",
+        "number": "4",
+        "aliases": [
+          "Book 04 - Tehanu"
+        ]
+      },
+      {
+        "title": "Tales From Earthsea",
+        "number": "5",
+        "aliases": [
+          "Book 05 Tales From Earthsea"
+        ]
+      },
+      {
+        "title": "The Other Wind",
+        "number": "6",
+        "aliases": [
+          "Book 06 - The Other Wind"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  },
+  {
+    "name": "Sprawl",
+    "author": "William Gibson",
+    "books": [
+      {
+        "title": "Johnny Mnemonic",
+        "number": "1",
+        "aliases": [
+          "Sprawl - Book 01 - Johnny Mnemonic"
+        ]
+      },
+      {
+        "title": "Burning Chrome",
+        "number": "2",
+        "aliases": [
+          "Sprawl - Book 02 - Burning Chrome"
+        ]
+      },
+      {
+        "title": "Neuromancer",
+        "number": "3",
+        "aliases": [
+          "Sprawl - Book 03 - Neuromancer"
+        ]
+      },
+      {
+        "title": "Count Zero",
+        "number": "4",
+        "aliases": [
+          "Sprawl - Book 04 - Count Zero"
+        ]
+      }
+    ],
+    "note": "Order from your library's own numbering"
+  }
+]
