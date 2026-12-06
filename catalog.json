@@ -359,10 +359,6 @@
         "number": "4"
       },
       {
-        "title": "The Prefect",
-        "number": "5"
-      },
-      {
         "title": "Diamond Dogs, Turquoise Days",
         "number": "6"
       }
@@ -373,6 +369,10 @@
     "name": "The Prefect Dreyfus Emergencies",
     "author": "Alastair Reynolds",
     "books": [
+      {
+        "title": "The Prefect",
+        "number": "1"
+      },
       {
         "title": "Elysium Fire",
         "number": "2"
@@ -3077,6 +3077,14 @@
         ]
       },
       {
+        "title": "The Sign of the Four",
+        "number": "1a",
+        "aliases": [
+          "Sherlock Holmes - Book 01a - The Sign of the Four",
+          "Sign of The Four"
+        ]
+      },
+      {
         "title": "The Gloria Scott",
         "number": "2",
         "aliases": [
@@ -3096,6 +3104,14 @@
         "number": "4",
         "aliases": [
           "Sherlock Holmes - Book 04 - The Speckled Band"
+        ]
+      },
+      {
+        "title": "A Scandal In Bohemia",
+        "number": "4a",
+        "aliases": [
+          "A Scandal in Bohemia",
+          "Sherlock Holmes - Book 04a - A Scandal In Bohemia"
         ]
       },
       {
@@ -3239,6 +3255,13 @@
         "number": "24",
         "aliases": [
           "Sherlock Holmes - Book 24 - The Adventure of the Final Problem"
+        ]
+      },
+      {
+        "title": "The Hound of the Baskervilles",
+        "number": "24a",
+        "aliases": [
+          "Sherlock Holmes - Book 24a - The Hound of the Baskervilles"
         ]
       },
       {
@@ -3419,6 +3442,14 @@
         "aliases": [
           "Sherlock Holmes - Book 49 - The Adventure of the Lion’s Mane",
           "The Adventure of the Lion's Mane"
+        ]
+      },
+      {
+        "title": "The Adventure Of The Creeping Man",
+        "number": "49a",
+        "aliases": [
+          "Sherlock Holmes - Book 49a - The Adventure Of The Creeping Man",
+          "The Adventure of the Creeping Man"
         ]
       },
       {
@@ -3692,10 +3723,6 @@
     "name": "The Hunger Games",
     "author": "Suzanne Collins",
     "books": [
-      {
-        "title": "The Hunger Games",
-        "number": "1"
-      },
       {
         "title": "Catching Fire",
         "number": "2"

@@ -29,7 +29,7 @@ Shelfbound downloads `catalog.json` from this repo every time it opens, so new o
 ]
 ```
 
-- `number` can be a whole number, a decimal (to slot a book between two others), or omitted for tie-ins (they become `T01`, `T02`… and sort after the series).
+- `number` can be a whole number, a decimal (to slot a book between two others), a letter suffix like `1a` (sorts right after `1`), or omitted for tie-ins (they become `T01`, `T02`… and sort after the series).
 - `author` may be empty (`""`) to match any author, which helps when files are tagged with a narrator or co-author.
 - `aliases` lists other titles the same book is tagged with.
 
