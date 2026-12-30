@@ -34,3 +34,8 @@ Shelfbound downloads `catalog.json` from this repo every time it opens, so new o
 - `aliases` lists other titles the same book is tagged with.
 
 Shelfbound writes Sort Album as `<Series without "The"> <NN> - <Title>`, e.g. `Dark Tower 04.5 - The Wind Through the Keyhole`.
+
+## Story-order codes (Shelfbound 1.5+)
+A series may add `"code"` (2–6 capital letters, e.g. `"ASM"`) and `"universe"` (a display name).
+Shelfbound's Story Order tab then names books `CODE NN · Title` in Plex, in the list's number order.
+Series without a code are left alone.
